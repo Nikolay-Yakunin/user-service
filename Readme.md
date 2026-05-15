@@ -34,7 +34,7 @@ go install github.com/swaggo/swag/cmd/swag@latest
 
 Generate docs:
 ```bash
-swag init --dir cmd
+swag init --output docs/swagger --dir cmd
 ```
 
 How to check docs?:

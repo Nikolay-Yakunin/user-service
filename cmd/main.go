@@ -5,7 +5,7 @@ import (
 	"log/slog"
 	"time"
 
-	_ "user-service/docs"
+	_ "user-service/docs/swagger"
 	"user-service/pkg/logger"
 	"user-service/pkg/router"
 
